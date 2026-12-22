@@ -1,0 +1,26 @@
+{
+    "name": "sample/cod-confirmation",
+    "description": "A cash-on-delivery order ships only after its buyer says yes.",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.3",
+        "ext-pdo_sqlite": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.0"
+    },
+    "autoload": {
+        "psr-4": { "CodConfirmation\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "CodConfirmation\\Tests\\": "tests/" }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "demo": "@php demo.php"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
